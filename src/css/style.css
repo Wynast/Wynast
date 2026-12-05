@@ -40,3 +40,5 @@ ul {
 li {
   margin-left: 13%; /* Adjust this percentage to control how far toward the center it moves */
 }
+
+img { max-width: 100%; height: auto; }

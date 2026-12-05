@@ -3,16 +3,26 @@ import { InputPathToUrlTransformPlugin } from "@11ty/eleventy";
 import { HtmlBasePlugin } from "@11ty/eleventy";
 
 export default function(eleventyConfig) {
-	//image plugin
-	eleventyConfig.addPlugin(eleventyImageTransformPlugin);
-	//css
+	//image plugin below
+	eleventyConfig.addPlugin(eleventyImageTransformPlugin, {
+  widths: [400, 800, "auto"], // auto for original i think
+  formats: ["avif", "webp", "jpeg"],
+  htmlOptions: {
+    imgAttributes: {
+      loading: "lazy",
+      decoding: "async",
+      sizes: "(max-width: 800px) 100vw, 800px",
+    },
+  },
+});
+	//css below
 	eleventyConfig.addPassthroughCopy("src/css");
-	//url plugin
+	//url plugin below
 	eleventyConfig.addPlugin(InputPathToUrlTransformPlugin);
 	//idek
-	// css i think???
+	// css i think??? below
 	eleventyConfig.addWatchTarget("src/css");
-	//idk liquid stuff???
+	//idk liquid stuff??? below
 	eleventyConfig.addLiquidFilter("safe", (value) => value);
 	eleventyConfig.addPlugin(HtmlBasePlugin);
 
