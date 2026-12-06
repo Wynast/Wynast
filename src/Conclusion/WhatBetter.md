@@ -8,6 +8,12 @@
 ![MCF.png](./MCF.png)
 https://www.pr.uoguelph.ca/main-campus-facility-service-disruption-and-shutdown-notifications
 
+The University of Guelph also maintains a Campus Status page. 
+![CampusStatus.png](./CampusStatus.png)
+https://www.uoguelph.ca/campus-status
+
+However, this page also does not list washroom inavailablity. For instance, the University Centre has had messages posted since September notifying that the Level 0 Washrooms and Ablution spaces are closed. Nothing on the University's website informs one of this.
+![20261201_142929.jpg](20261201_142929.jpg)
 Next: [Conclusion](Conclusion.md)
 ***
 
