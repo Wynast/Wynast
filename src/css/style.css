@@ -35,10 +35,36 @@ hr {
   padding-top: 50px;
 }
 ul {
-  margin-left: 25%; /* Adjust this percentage to control how far toward the center it moves */
+  margin-left: 25%; /* Adjust this percentage to control how far towards the centre */
 }
 li {
-  margin-left: 13%; /* Adjust this percentage to control how far toward the center it moves */
+  margin-left: 13%; /* Adjust this percentage to control how far towards the centre */
 }
 
 img { max-width: 100%; height: auto; }
+
+
+.tall-image {
+  display: block;
+  margin: 1.5rem auto; /* Centres the image*/
+  max-height: 65vh;
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  border-radius: 6px;
+}
+
+img {
+  display: block;
+  margin: 1.5rem auto;
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+a:has(img) {
+  text-decoration: none;
+  display: block; /* semi-block reduces block wrapping but breaks the block half the time idk why */
+  margin: 1.5rem auto;
+}
+
