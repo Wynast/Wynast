@@ -3,7 +3,6 @@ import { InputPathToUrlTransformPlugin } from "@11ty/eleventy";
 import { HtmlBasePlugin } from "@11ty/eleventy";
 import markdownIt from "markdown-it";
 import markdownItAttrs from "markdown-it-attrs";
-import { imageSize } from "image-size";
 import markdownItImageFigures from "markdown-it-image-figures";
 
 export default function(eleventyConfig) {

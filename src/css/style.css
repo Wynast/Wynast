@@ -7,7 +7,8 @@
 
 p {
   max-width: 125ch; 
-  padding-inline: 1rem; 
+  padding-inline: 1.1rem; 
+  font-size: 1.1rem;
   text-align: left;
   padding-left: 10%;
   font-family: Georgia, Gelasio, Baskerville, serif;
@@ -17,6 +18,7 @@ p {
 body {
   font-family: Georgia, Gelasio, Baskerville, serif;
   background-color: #f4ecd8;
+  font-size: 1.1rem;
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -35,13 +37,13 @@ hr {
   padding-top: 50px;
 }
 ul {
-  margin-left: 25%; /* Adjust this percentage to control how far towards the centre */
+  margin-left: 25%; /* Adjust to control how far towards the centre */
+    font-size: 1.1rem;
 }
 li {
-  margin-left: 13%; /* Adjust this percentage to control how far towards the centre */
+  margin-left: 13%; /* Adjust to control how far towards the centre */
+    font-size: 1.1rem;
 }
-
-img { max-width: 100%; height: auto; }
 
 
 .tall-image {
