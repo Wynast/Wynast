@@ -66,13 +66,22 @@ img {
 
 a:has(img) {
   text-decoration: none;
-  display: block; /* semi-block reduces block wrapping but breaks the block half the time idk why */
+  display: block; 
   margin: 1.5rem auto;
 }
 a:has(p) {
   text-decoration: none;
-  display: block; /* semi-block reduces block wrapping but breaks the block half the time idk why */
+  display: block; 
   margin: 1.5rem auto;
   text-indent: 0rem;
 }
 
+.citations p {
+
+  text-indent: -2.55em;
+  margin-bottom: 1.1rem;
+  line-height: 1.55rem;
+  overflow-wrap: break-word; 
+  padding-left: 10%;
+  font-family: Georgia, Gelasio, Baskerville, serif;
+}
