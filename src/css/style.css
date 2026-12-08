@@ -69,4 +69,10 @@ a:has(img) {
   display: block; /* semi-block reduces block wrapping but breaks the block half the time idk why */
   margin: 1.5rem auto;
 }
+a:has(p) {
+  text-decoration: none;
+  display: block; /* semi-block reduces block wrapping but breaks the block half the time idk why */
+  margin: 1.5rem auto;
+  text-indent: 0rem;
+}
 

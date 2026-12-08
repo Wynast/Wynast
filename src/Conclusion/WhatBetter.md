@@ -11,7 +11,7 @@ The University of Guelph also maintains a Campus Status page.
 
 However, this page also does not list washroom inavailablity. For instance, the University Centre has had messages posted since September notifying that the Level 0 Washrooms and Ablution spaces are closed. Nothing on the site informs you of this.
 ![UC Sign stating Level 0 Washrooms and Ablution Spaces are closed](./20261201_142929.jpg "UC Sign stating Level 0 Washrooms and Ablution Spaces are closed"){.tall-image}
-Changing these pages to include information would be useful for all people.
+Changing these pages to include information would be useful for all people. Another change that could be beneficial would be to update the campus map to allow one to quickly spot what buildings have what kinds of washroom. Yet another change that would aid in washroom accessibility would be to create a page like TMU's listing various spaces with accessible facilities and what specific accessibility features and amenities they held.
 Next: [Conclusion](Conclusion.md)
 ***
 
