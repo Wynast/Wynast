@@ -46,4 +46,40 @@ Toronto Metropolitan University (TMU). “Single-Occupancy Washrooms.” Accesse
 “University of Guelph Accessibility Plans | Diversity and Human Rights (DHR).” Accessed November 17, 2026. https://www.uoguelph.ca/diversity-human-rights/accessibility-resources/university-guelph-accessibility-plans.
 
 “University of Guelph’s Multi-Year Accessibility Plan 2025-2027.” University of Guelph, 2025. https://www.uoguelph.ca/diversity-human-rights/accessibility-resources/university-guelph-accessibility-plans
+
+***
+Antonio Laguna. “Markdown-It-Image-Figures.” Npm, January 7, 2023. https\://www\.npmjs.com/package/markdown-it-image-figures.
+
+Arve Seljebu. “Markdown-It-Attrs.” Npm, July 27, 2026. https\://www\.npmjs.com/package/markdown-it-attrs.
+
+DEV Community. “Add HTML Classes to 11ty Markdown Content.” January 20, 2021. https\://dev.to/giulia_chiola/add-html-classes-to-11ty-markdown-content-18ic.
+
+Eleventy. “Configuration.” November 19, 2026. https\://www\.11ty.dev/docs/config/.
+
+Eleventy. “HTML.” November 19, 2026. https\://www\.11ty.dev/docs/languages/html/.
+
+Eleventy. “HTML Base.” November 19, 2026. https\://www\.11ty.dev/docs/plugins/html-base/.
+
+Eleventy. “Image.” November 19, 2026. https\://www\.11ty.dev/docs/plugins/image/.
+
+Eleventy. “InputPath to URL.” November 19, 2026. https\://www\.11ty.dev/docs/plugins/inputpath-to-url/.
+
+Eleventy. “Markdown.” November 19, 2026. https\://www\.11ty.dev/docs/languages/markdown/.
+
+KIRUPA. “Hanging Indents.” July 4, 2026. https\://www\.kirupa.com/html5/hanging_indents.htm.
+
+Matt Cone. “Markdown Cheat Sheet.” Markdown Guide, 2026. https\://www\.markdownguide.org/cheat-sheet/.
+
+MDN Web Docs. “CSS Reference - CSS.” November 13, 2025. https\://developer.mozilla.org/en-US/docs/Web/CSS/Reference.
+
+MDN Web Docs. “Text-Indent CSS Property - CSS.” April 20, 2026. https\://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-indent.
+
+“Online Interactive CSS Cheat Sheet.” Accessed December 6, 2026. https\://htmlcheatsheet.com/css/.
+
+W3Schools. “CSS Reference.” Accessed December 6, 2026. https\://www\.w3schools.com/cssref/index.php.
+
+W3Schools. “CSS Tutorial.” Accessed December 8, 2026. https\://www\.w3schools.com/css/default.asp.
+
+“Writing Markdown | Zettlr Documentation.” Accessed November 27, 2026. https\://docs.zettlr.com/en/first-time-users/writing-markdown.html.
+
 </div>
