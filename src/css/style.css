@@ -36,6 +36,12 @@ hr {
 .box {
   padding-top: 50px;
 }
+
+.test12345 {
+  padding-top: 50px;
+  font-size: 30wh;
+}
+
 ul {
   margin-left: 25%; /* Centre but left */
     font-size: 1.1rem;

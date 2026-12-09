@@ -9,7 +9,7 @@ export default function(eleventyConfig) {
 	const md = markdownIt({ html: true }).use(markdownItAttrs);
 	//image plugin below
 	eleventyConfig.addPlugin(eleventyImageTransformPlugin, {
-  widths: [400, 600, 800, 1000, 1200,], // "auto" for original i think
+  widths: [400, 600, 800, 1000, 1200,], // "auto" for original i think 
   formats: ["avif", "webp", "jpeg"],
   htmlOptions: {
     imgAttributes: {
@@ -42,7 +42,7 @@ export default function(eleventyConfig) {
 	//idek
 	// css i think??? below
 	eleventyConfig.addWatchTarget("src/css");
-	//idk liquid stuff??? below
+	// liquid stuff??? below. breaks if i remove 
 	eleventyConfig.addLiquidFilter("safe", (value) => value);
 	eleventyConfig.addPlugin(HtmlBasePlugin);
 
