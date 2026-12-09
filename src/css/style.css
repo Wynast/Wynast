@@ -79,9 +79,14 @@ a:has(p) {
 .citations p {
 
   text-indent: -2.55em;
-  margin-bottom: 1.1rem;
-  line-height: 1.55rem;
+  margin-bottom: 1.25rem;
+  line-height: 1.5rem;
   overflow-wrap: break-word; 
   padding-left: 10%;
   font-family: Georgia, Gelasio, Baskerville, serif;
+}
+
+.bib-title {
+	margin-left: 25%; 
+	display: semi-block; 
 }

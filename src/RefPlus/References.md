@@ -2,8 +2,7 @@
 
 Further Reading: [Here](FurtherReading.md) 
 
-## Works Cited
-&nbsp;
+## Bibliography{.bib-title}
 
 <div class="citations">
 
