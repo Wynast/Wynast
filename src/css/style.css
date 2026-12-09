@@ -7,7 +7,8 @@
 
 p {
   max-width: 125ch; 
-  padding-inline: 1rem; 
+  padding-inline: 1.1rem; 
+  font-size: 1.1rem;
   text-align: left;
   padding-left: 10%;
   font-family: Georgia, Gelasio, Baskerville, serif;
@@ -17,6 +18,7 @@ p {
 body {
   font-family: Georgia, Gelasio, Baskerville, serif;
   background-color: #f4ecd8;
+  font-size: 1.1rem;
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -34,9 +36,63 @@ hr {
 .box {
   padding-top: 50px;
 }
+
+.test12345 {
+  padding-top: 50px;
+  font-size: 30wh;
+}
+
 ul {
-  margin-left: 25%; /* Adjust this percentage to control how far toward the center it moves */
+  margin-left: 25%; /* Centre but left */
+    font-size: 1.1rem;
 }
 li {
-  margin-left: 13%; /* Adjust this percentage to control how far toward the center it moves */
+  margin-left: 13%; 
+    font-size: 1.1rem;
+}
+
+
+.tall-image {
+  display: block;
+  margin: 1.5rem auto; /* Centre image*/
+  max-height: 65vh;
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  border-radius: 6px;
+}
+
+img {
+  display: block;
+  margin: 1.5rem auto;
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+a:has(img) {
+  text-decoration: none;
+  display: block; 
+  margin: 1.5rem auto;
+}
+a:has(p) {
+  text-decoration: none;
+  display: block; 
+  margin: 1.5rem auto;
+  text-indent: 0rem;
+}
+
+.citations p {
+
+  text-indent: -2.55em;
+  margin-bottom: 1.25rem;
+  line-height: 1.5rem;
+  overflow-wrap: break-word; 
+  padding-left: 10%;
+  font-family: Georgia, Gelasio, Baskerville, serif;
+}
+
+.bib-title {
+	margin-left: 25%; 
+	display: semi-block; 
 }
