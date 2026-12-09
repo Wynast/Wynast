@@ -37,18 +37,18 @@ hr {
   padding-top: 50px;
 }
 ul {
-  margin-left: 25%; /* Adjust to control how far towards the centre */
+  margin-left: 25%; /* Centre but left */
     font-size: 1.1rem;
 }
 li {
-  margin-left: 13%; /* Adjust to control how far towards the centre */
+  margin-left: 13%; 
     font-size: 1.1rem;
 }
 
 
 .tall-image {
   display: block;
-  margin: 1.5rem auto; /* Centres the image*/
+  margin: 1.5rem auto; /* Centre image*/
   max-height: 65vh;
   max-width: 100%;
   width: auto;

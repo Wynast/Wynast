@@ -1,4 +1,4 @@
-# Accessibility
+# Bathroom Accessibility and Guelph
 
                 The accessibility of bathroom/washroom facilities depends on numerous factors. To examine the accessibility of a bathroom, one thus must ascertain these components of accessibility. 
                 
