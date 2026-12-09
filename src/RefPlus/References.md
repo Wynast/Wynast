@@ -1,7 +1,7 @@
 [Home](../index.md)
 
 Further Reading: [Here](FurtherReading.md) 
-
+&nbsp;
 ## Bibliography{.bib-title}
 
 <div class="citations">

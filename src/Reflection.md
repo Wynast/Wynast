@@ -1,5 +1,6 @@
 [Home](./index.md)
 ### Reflection
+***
 &nbsp;
 For the project, I decided to write something. Due to requirements on utilising digital mediums and formats as well as the affordances of the web, I opted to then use the written material for a website. As I did not have experience with this, I opted to after some consideration move my written material from a word document into a number of markdown document which supported imagery and links, with the eleventy tool used to convert the markdown files into a static website. I selected the zettlr software to create markdown documents.
 
